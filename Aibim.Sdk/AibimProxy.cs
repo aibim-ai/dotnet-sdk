@@ -1,5 +1,6 @@
 using System.Collections.Concurrent;
 using System.Reflection;
+using System.Runtime.CompilerServices;
 using Aibim.Sdk.Exceptions;
 using Aibim.Sdk.Models;
 

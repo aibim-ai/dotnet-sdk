@@ -158,7 +158,7 @@ internal sealed class AibimHttpClient : IDisposable
             {
                 response = await _http.SendAsync(request, ct).ConfigureAwait(false);
             }
-            catch (HttpRequestException ex) when (attempt < _maxRetries)
+            catch (HttpRequestException) when (attempt < _maxRetries)
             {
                 await DelayForRetry(attempt, ct).ConfigureAwait(false);
                 attempt++;
