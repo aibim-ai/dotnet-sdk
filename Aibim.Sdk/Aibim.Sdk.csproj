@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PackageId>Aibim.Sdk</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>AIBIM</Authors>
+    <Description>AIBIM SDK — Route LLM traffic through AI security proxy for prompt injection detection</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RepositoryUrl>https://github.com/aibim-ai/dotnet-sdk</RepositoryUrl>
+    <PackageTags>ai;security;llm;proxy;prompt-injection;openai</PackageTags>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <RootNamespace>Aibim.Sdk</RootNamespace>
+  </PropertyGroup>
+</Project>
